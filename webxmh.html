@@ -1,0 +1,243 @@
+<style>
+	*{
+		line-height: 1;
+		color: white;
+	}
+	body{
+		background-color: black
+	}
+	.outside{
+		background-color: #212121;
+		width: fit-content;
+		padding-bottom: 2px;
+		height: fit-content;
+	}
+	.outside:hover{
+		background-color: #4a5f84
+	}
+	.title{
+		font-size: 8pt;
+		padding: 2px;	
+		border-style: solid;
+		border-color: #444444;
+		border-width: 1px;
+	}
+	.inside{
+		background-color: black;
+		margin-left: 2px;
+		margin-right: 2px;
+		height: fit-content;
+	}	
+	.colorwin{
+		width: 100%;
+	}
+	input{
+		width: 100%;
+		height: 50px;
+		border: 0px;
+		background-color: transparent;
+	}
+</style>
+<body style="
+	display: grid;
+	grid-template-columns: auto 1fr;
+	justify-content: start;">
+<div style="
+	display: flex;
+	flex-direction: column;
+	width: fit-content;
+">
+
+<div class="outside">
+<div class="title">webxmh</div>
+<div class="inside term">
+<pre style="margin: 0" class="term">                     
+                     <span class="lightred">`-/oshdmNMNdhyo+:-`</span>    zhiwu@NetBSD
+<span class="white">y</span><span class="lightred">/s+:-``    `.-:+oydNMMMMNhs/-``</span>            ------------
+<span class="white">-m+</span><span class="lightred">NMMMMMMMMMMMMMMMMMMMNdhmNMMMmdhs+/-`     OS</span>: NetBSD 11.0 amd64
+ <span class="white">-m+</span><span class="lightred">NMMMMMMMMMMMMMMMMMMMMmy+:`              Host</span>: OptiPlex 3010 (01)
+  <span class="white">-N/</span><span class="lightred">dMMMMMMMMMMMMMMMds:`                   Kernel</span>: NetBSD 11.0
+   <span class="white">-N/</span><span class="lightred">hMMMMMMMMMmho:`                       Uptime</span>: 1 hour, 8 mins
+    <span class="white">-N/</span><span class="lightred">-:/++/:.`                            Packages</span>: 143 (pkgsrc)
+     <span class="white">:M+</span>                                   <span class="lightred"> Shell</span>: fish 4.7.1
+      <span class="white">:Mo</span>                                  <span class="lightred"> Display (DELL E1916H)</span>: 1366x768 in 19", 60 Hz
+       <span class="white">:Ms</span>                                 <span class="lightred"> Display (ED270U S3)</span>: 1920x1080 in 27", 60 Hz 
+        <span class="white">:Ms</span>                                <span class="lightred"> WM</span>: i3 4.25.1 (2026-02-06) (X11)
+         <span class="white">:Ms</span>                               <span class="lightred"> Terminal</span>: xterm 397
+          <span class="white">:Ms</span>                              <span class="lightred"> Terminal Font</span>: Terminus (11pt)
+           <span class="white">:Ms</span>                             <span class="lightred"> CPU</span>: Intel(R) Core(TM) i5-3470S (4)
+            <span class="white">:Ms</span>                            <span class="lightred"> GPU 1</span>: Intel Device 0152 (VGA compatible)
+             <span class="white">:Ms</span>                           <span class="lightred"> GPU 2</span>: Intel Mesa DRI Intel(R) HD  Graphics 2500 (IVB GT1)
+              <span class="white">:Ms</span>                          <span class="lightred"> Memory</span>: 1.67 GiB / 3.76 GiB (<span class="lightred">44%</span>)
+                                           <span class="lightred"> Swap</span>: 0 B / 4.84 GiB (<span class="green">0%</span>)
+                                           <span class="lightred"> Disk (/)</span>: 3.67 GiB / 34.08 GiB (<span class="green">15%</span>) - ffs
+                                           <span class="lightred"> Local IP (urndis0)</span>: 10.80.68.12/24
+                                           <span class="lightred"> Locale</span>: en_US.UTF-8
+                   
+                                            <span class="black">███</span><span class="red">███</span><span class="green">███</span><span class="orange">███</span><span class="blue">███</span><span class="pink">███</span><span class="cyan">███</span><span class="white">███</span>
+                                            <span class="lightblack">███</span><span class="lightred">███</span><span class="lightgreen">███</span><span class="lightorange">███</span><span class="lightblue">███</span><span class="lightpink">███</span><span class="lightcyan">███</span><span class="lightwhite">███</span>
+
+
+</pre>
+</div>
+</div>
+<div style="
+	display: grid;
+	grid-template-columns: auto auto auto auto auto auto auto auto;
+">
+	<div class="outside colorwin">
+		<div class="title">black</div>
+			<div class="inside" class="term">
+				<input type="color" picker="0" id="blackpicker" value="#a8a8a8" oninput="change('blackpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">red</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="1" id="redpicker" value="#a80000" oninput="change('redpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">green</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="2" id="greenpicker" value="#00a800" oninput="change('greenpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">orange</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="3" id="orangepicker" value="#a85400" oninput="change('orangepicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">blue</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="4" id="bluepicker" value="#0000a8" oninput="change('bluepicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">pink</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="5" id="pinkpicker" value="#a800a8" oninput="change('pinkpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">cyan</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="6" id="cyanpicker" value="#00a8a8" oninput="change('cyanpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">white</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="7" id="whitepicker" value="#a8a8a8" oninput="change('whitepicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightblack</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="8" id="lightblackpicker" value="#545454" oninput="change('lightblackpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightred</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="9" id="lightredpicker" value="#fc5454" oninput="change('lightredpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightgreen</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="10" id="lightgreenpicker" value="#54fc54" oninput="change('lightgreenpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightorange</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="11" id="lightorangepicker" value="#fcfc54" oninput="change('lightorangepicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightblue</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="12" id="lightbluepicker" value="#5454fc" oninput="change('lightbluepicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightpink</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="13" id="lightpinkpicker" value="#fc54fc" oninput="change('lightpinkpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightcyan</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="14" id="lightcyanpicker" value="#54fcfc" oninput="change('lightcyanpicker')">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">lightwhite</div>
+			<div class="inside" class="term">
+			<input 	type="color" picker="15" id="lightwhitepicker" value="#fcfcfc" oninput="change('lightwhitepicker')">
+			</div>
+	</div>
+</div>
+	<div class="outside colorwin">
+		<div class="title">fore</div>
+			<div class="inside" class="term">
+			<input 	type="color" id="forepicker" value="#ffffff" oninput="fg()">
+			</div>
+	</div>
+	<div class="outside colorwin">
+		<div class="title">back</div>
+			<div class="inside" class="term">
+			<input 	type="color" id="backpicker" value="#000000" oninput="bg()">
+			</div>
+		</div>
+</div>
+	<div>
+	<div class="outside" style="width: 100%;">
+		<div class="title">config</div>
+			<div class="inside" class="term" id="config">
+				
+			</div>
+		</div>
+	<br>
+	// maybe one day i add this for all fastfetches
+	<br>
+	// btw haiiiiiii
+	<div>
+</body>
+<script>
+	let gen = ["","","","","","","","","","","","","","","","", "", ""]
+	function change(picker){
+		let c = document.getElementById(picker).value;	
+		let color = picker.slice(0, -6);
+		let p = document.getElementById(picker).getAttribute("picker");
+		const spans = document.querySelectorAll(`span.${color}`);
+		let i = 0;
+		spans.forEach(span => {
+			span.style.color = c;
+		});
+		gen[p] = `xterm*color${p}: rgb:${c.slice(1, 3)}/${c.slice(3, 5)}/${c.slice(5, 7)}\n`
+		document.getElementById("config").innerText = gen.join('')
+	}	
+	function bg(){
+		c = document.getElementById("backpicker").value;
+		document.querySelectorAll('.term').forEach(x => {x.style.backgroundColor = c})
+		gen[16] = `xterm*background: rgb:${c.slice(1, 3)}/${c.slice(3, 5)}/${c.slice(5, 7)}\n`
+		document.getElementById("config").innerText = gen.join('')
+	}
+	function fg(){
+		c = document.getElementById("forepicker").value;
+		document.querySelectorAll('.term').forEach(x => x.style.color = c)
+		gen[17] = `xterm*foreground: rgb:${c.slice(1, 3)}/${c.slice(3, 5)}/${c.slice(5, 7)}\n`
+		document.getElementById("config").innerText = gen.join('')
+	}
+	document.querySelectorAll('input[type="color"]').forEach(i => {
+		change(i.id);
+		bg();
+		fg();
+	}); bg(); fg();
+</script>
+
